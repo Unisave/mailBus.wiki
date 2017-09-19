@@ -7,4 +7,4 @@ This project is divided based on the three primary functions they perform:
 
 Additional interfaces and data structures have also been added to this to enhance to the functionality and efficieny of the project. Some of these will be listed subsequently
 
-![DFD](/blob/develop/wikiAssets/images/1.svg)
+![](mailBus/blob/develop/wikiAssets/images/1.svg)
