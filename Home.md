@@ -8,3 +8,5 @@ This project is divided based on the three primary functions they perform:
 Additional interfaces and data structures have also been added to this to enhance to the functionality and efficieny of the project. Some of these will be listed subsequently
 
 ![](https://github.com/Unisave/mailBus/raw/develop/wikiAssets/images/MailBus%20FinalPhase%20Stitch%20(1).jpg)
+
+![](mailBus/wikiAssets/images/1.svg)
