@@ -7,4 +7,4 @@ This project is divided based on the three primary functions they perform:
 
 Additional interfaces and data structures have also been added to this to enhance to the functionality and efficieny of the project. Some of these will be listed subsequently
 
-![DFD](https://www.dropbox.com/s/4t759xdjxf6aico/MailBus%20FinalPhase%20Stitch%20%281%29%20%281%29.svg)
+![DFD](wikiAssets/images)
