@@ -9,4 +9,4 @@ Additional interfaces and data structures have also been added to this to enhanc
 
 ![](https://github.com/Unisave/mailBus/raw/develop/wikiAssets/images/MailBus%20FinalPhase%20Stitch%20(1).jpg)
 
-Full image :arrow_forward: [Level 1 DFD](https://github.com/Unisave/mailBus/raw/develop/wikiAssets/images/MailBus%20FinalPhase%20Stitch%20(1).jpg)
+Full image :arrow_forward: [![](https://github.com/Unisave/mailBus/raw/develop/wikiAssets/images/MailBus%20FinalPhase%20Stitch%20(1).jpg)](https://github.com/Unisave/mailBus/raw/develop/wikiAssets/images/MailBus%20FinalPhase%20Stitch%20(1).jpg)
